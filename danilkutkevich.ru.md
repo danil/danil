@@ -42,8 +42,10 @@ GitHub/[danil](https://github.com/danil)
 
    <sup><sub>
    HA-архитектура (спроектирована до меня): сегменты по артикулу
-   зеркалируются между ЦОД, BGP anycast для failover, eventual consistency,
-   запись через Kafka (байты по HTTP) с LWW.
+   зеркалируются между ЦОД,
+   <span title="Border Gateway Protocol">BGP</span> anycast для failover,
+   eventual consistency, запись через Kafka (байты по HTTP)
+   с <span title="Last Write Wins">LWW</span>.
    Отказ узла или ЦОД не влияет на доступность;
    события, дошедшие до Kafka, не теряются.
    <!-- * HA-архитектуру спроектировали до меня. Отказоустойчивость обеспечивается:  
