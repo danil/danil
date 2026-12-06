@@ -97,10 +97,10 @@ GitHub/[danil](https://github.com/danil)
       (Go, ClickHouse, etcd).
       Этого хранилища не было в production так как API находилось в процессе стабилизации.
 
-      * Реализовал хранение <span title="metadata">метаданных</span> в <span title="атрибуты файлов https://en.wikipedia.org/wiki/Extended_file_attributes">XATTR</span>
+      * Реализовал хранение <span title="metadata">метаданных</span> в <span title="атрибуты файлов Extended file attributes">XATTR</span>
         — исключил из горячего пути базу данных
 
-      * Реализовал подписку и отписку <span title="https://en.wikipedia.org/wiki/WebSocket_Secure">WSS</span>
+      * Реализовал подписку и отписку <span title="WebSocket Secure">WSS</span>
         — предоставил декларативный метод для быстрого расширения
 
       <!-- * Keycloak -->
