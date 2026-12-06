@@ -78,7 +78,7 @@ GitHub/[danil](https://github.com/danil)
         — операция над множеством файлов стала практически мгновенной
         в восприятии пользователя
 
-      * Реализовал mTLS-изоляцию клиентских томов <!-- volume -->
+      * Реализовал mTLS-изоляцию клиентских <span title="volume">томов</span>
         — клиентские тома получили защиту от посторонних записей
         со стороны других клиентов
 
@@ -87,7 +87,7 @@ GitHub/[danil](https://github.com/danil)
         (~10k+ RPS на каждом сервере <!-- `3/4` *запись* + `1/4` *чтение* -->)
 
       * Реализовал систему <!-- BasketSync --><!-- копирования между зеркалами для -->
-        эффективного распределения томов <!-- volume -->
+        эффективного распределения <span title="volume">томов</span>
         — выровнял чтение между накопителями информации
         (uniform distribution без перекоса data skew)
 
@@ -95,10 +95,10 @@ GitHub/[danil](https://github.com/danil)
       (Go, ClickHouse, etcd).
       Этого хранилища не было в production так как API находилось в процессе стабилизации.
 
-      * Реализовал хранение метаданных <!-- metadata --> в атрибутах файлов XATTR <!-- https://en.wikipedia.org/wiki/Extended_file_attributes -->
+      * Реализовал хранение <span title="metadata">метаданных</span> в <span title="атрибуты файлов https://en.wikipedia.org/wiki/Extended_file_attributes">XATTR</span>
         — исключил из горячего пути базу данных
 
-      * Реализовал подписку и отписку WSS <!-- https://en.wikipedia.org/wiki/WebSocket_Secure -->
+      * Реализовал подписку и отписку <span title="https://en.wikipedia.org/wiki/WebSocket_Secure">WSS</span>
         — предоставил декларативный метод для быстрого расширения
 
       <!-- * Keycloak -->
