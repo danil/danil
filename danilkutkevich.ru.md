@@ -38,9 +38,9 @@ GitHub/[danil](https://github.com/danil)
    старший бэкенд-разработчик
 
    Высоконагруженное файловое хранилище
-   (Go, Prometheus, Grafana,
-   ClickHouse, etcd,
-   5+ ЦОД, 100+ bare-metal Linux-серверов)
+   (5+ ЦОД, 100+ bare-metal Linux-серверов,
+   Go, Prometheus, Grafana,
+   ClickHouse, etcd)
    — это хранилище обслуживает почти все файлы production,
    иллюстрации карточек товаров,
    статику мобильного и интернет-приложений
