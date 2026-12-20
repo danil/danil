@@ -15,6 +15,15 @@
 <!-- Привык к highload 10k+ RPS (чтение на каждом сервере) --><!-- https://en.wikipedia.org/wiki/C10k_problem -->
 <!-- Рассчитываю на вознаграждение 100500k рублей net -->
 
+## Контакты
+
+Формат: офис Москва и Петербург, живу на два города (готов с первого дня)  
+Telegram&nbsp; [t.me/danilkutkevich](https://telegram.me/danilkutkevich)  
+Эл.почта <danil@kutkevich.org>  
+Телефон +7 921 338 0130  
+VK/[danilkutkevich](https://vk.com/danilkutkevich)  
+GitHub/[danil](https://github.com/danil)
+
 ## Навыки
 
 <sup><sub>Backend:</sub></sup> Go 9+ лет, Highload 1M+ RPS (чтение суммарно по кластеру)<!-- https://en.wikipedia.org/wiki/C10k_problem -->  
@@ -24,15 +33,6 @@
 <sup><sub>Практики:</sub></sup> <span title="High Availability">HA</span>, Микросервисы, CI/CD  
 <sup><sub>Прочее:</sub></sup> <span title="gRPC/Protobuf">gRPC</span>, ISO 8583, <span title="Clinical Document Architecture">HL7 FHIR/CDA</span>  
 <sup><sub>Английский язык:</sub></sup> технический, читаю документацию
-
-## Контакты
-
-Формат: офис Москва и Петербург, живу на два города (готов с первого дня)  
-Telegram&nbsp; [t.me/danilkutkevich](https://telegram.me/danilkutkevich)  
-Эл.почта <danil@kutkevich.org>  
-Телефон +7 921 338 0130  
-VK/[danilkutkevich](https://vk.com/danilkutkevich)  
-GitHub/[danil](https://github.com/danil)
 
 ## Опыт
 
