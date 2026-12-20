@@ -26,7 +26,7 @@ GitHub/[danil](https://github.com/danil)
 
 ## Навыки
 
-<sup><sub>Backend:</sub></sup> Go 9+ лет, Highload 1M+ RPS (чтение суммарно по кластеру)<!-- https://en.wikipedia.org/wiki/C10k_problem -->  
+<sup><sub>Backend:</sub></sup> Go 9+ лет, Highload 1M+ RPS (на чтение суммарно в кластере)<!-- https://en.wikipedia.org/wiki/C10k_problem -->  
 <sup><sub>Базы данных:</sub></sup> PostgreSQL, MySQL, ClickHouse, Redis, etcd  
 <sup><sub>Инфраструктура:</sub></sup> Kafka, Linux, Bash, K8s, Ansible  
 <sup><sub>Observability:</sub></sup> Prometheus, Grafana, OpenTelemetry  
@@ -53,7 +53,7 @@ GitHub/[danil](https://github.com/danil)
    BGP anycast,
    запись через Kafka,
    eventual consistency,
-   1M+ RPS чтение суммарно по production-кластеру),  
+   1M+ RPS на чтение суммарно в production-кластере),  
    в том числе:
 
    <!-- <sup><sub>
