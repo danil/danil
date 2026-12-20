@@ -154,10 +154,10 @@ GitHub/[danil](https://github.com/danil)
        и источником данных: transactional outbox + at-least-once доставка,
        потребитель идемпотентен (inbox) - итог effectively-once;  -->
 
+   * Инструментировал сервис (prometheus/client_golang) метрикой — отставанием outbox
+
    <!-- * Система на основе шаблонизатора для go generate и Protobuf-контракта,
      гарантирующая целостность передачи данных между микросервисами. -->
-
-   * Инструментировал сервис (prometheus/client_golang) метрикой — отставанием outbox
 
 3. <span title="08.2018—01.2021">2018—2021</span>
    [Рокетбанк][rocketbank.ru],
