@@ -154,7 +154,7 @@ GitHub/[danil](https://github.com/danil)
        и источником данных: transactional outbox + at-least-once доставка,
        потребитель идемпотентен (inbox) - итог effectively-once;  -->
 
-   * Команда, на основе go generate, формирующая код для outbox и inbox
+   * Команда формирующая код для outbox и inbox, на основе go generate,
      с использованием шаблонизатора и Protobuf-контракта,
      гарантирующая целостность передачи данных между микросервисами.
 
