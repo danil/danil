@@ -53,7 +53,7 @@ GitHub/[danil](https://github.com/danil)
    BGP anycast,
    запись через Kafka,
    eventual consistency,
-   1M+ RPS чтение суммарно по production-кластеру),
+   1M+ RPS чтение суммарно по production-кластеру),  
    в том числе:
 
    <!-- <sup><sub>
@@ -107,7 +107,7 @@ GitHub/[danil](https://github.com/danil)
 
    * Спроектировал систему <!-- BasketSync --><!-- копирования между зеркалами для -->
      эффективного распределения <span title="volume">томов</span>
-     — <span title="uniform distribution, устранил перекос распределения нагрузки data skew">выровнял чтение между накопителями информации</span>
+     — <span title="uniform distribution, устранил перекос распределения нагрузки data skew">выровнял чтение между накопителями</span>
 
    * Разработал высокопроизводительный клиент
      — выявил максимум RPS перед высоким сезоном
