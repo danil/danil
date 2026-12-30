@@ -5,14 +5,14 @@
 Привет!
 
 Я Данил,
-рассчитываю на роль старшего бэкенд-разработчика.
-Пишу [бэк][go8583]
+пишу [бэк][go8583]
 в основном на [Go][sqltee] с 2016-го.
 До 2016-го был [руби][rubycda].
 Писал <span title="файловое хранилище">[высоконагруженную инфраструктуру][wbtech.wildberries.ru]</span>,
 [финтех][Rocketbank1.0], [геймдев][Armor5Games] и [медтех][Medapp]
 <!-- Работаю и самостоятельно, и в команде единомышленников -->
 <!-- Привык к highload 10k+ RPS (чтение на каждом сервере) --><!-- https://en.wikipedia.org/wiki/C10k_problem -->
+<!-- Рассчитываю на роль старшего бэкенд-разработчика. -->
 <!-- Рассчитываю на вознаграждение ???k рублей net -->
 
 ## Контакты
@@ -28,7 +28,7 @@ GitHub/[danil](https://github.com/danil)
 
 <sup><sub>Backend:</sub></sup> Go 9+ лет, Highload 1M+ RPS (на чтение суммарно в кластере)<!-- https://en.wikipedia.org/wiki/C10k_problem -->  
 <sup><sub>Базы данных:</sub></sup> PostgreSQL, MySQL, ClickHouse, Redis, etcd  
-<sup><sub>Инфраструктура:</sub></sup> Kafka, Linux, Bash, K8s, Ansible  
+<sup><sub>Инфраструктура:</sub></sup> Kafka, Linux, Bash, Kubernetes, Ansible  
 <sup><sub>Observability:</sub></sup> Prometheus, Grafana, OpenTelemetry  
 <sup><sub>Практики:</sub></sup> <span title="High Availability">HA</span>, Микросервисы, CI/CD  
 <sup><sub>Прочее:</sub></sup> <span title="gRPC/Protobuf">gRPC</span>, ISO 8583, <span title="Clinical Document Architecture">HL7 FHIR/CDA</span>  
@@ -131,8 +131,10 @@ GitHub/[danil](https://github.com/danil)
    [Озон банк][bank.ozon.ru],
    ведущий бэкенд-разработчик
 
-   Банковское приложение на Go и PostgreSQL
-   (K8s, Prometheus, Grafana, OpenTelemetry, Jaeger),
+   Банковское приложение
+   (Go, PostgreSQL, Kafka, Kubernetes,
+   Prometheus, Grafana,
+   OpenTelemetry, Jaeger),
    в том числе спроектировал и реализовал:
 
    * Сервис налоговой отчётности (отправка в ФНС XML по [311-П][]
@@ -141,7 +143,7 @@ GitHub/[danil](https://github.com/danil)
      запросы [440-П][]<sup><sub>[1][440-п цб]</sub></sup>).
      Нагрузка умеренная (~100 RPS), цена ошибки высокая
      (штраф 20k-40k рублей за нарушение).
-     Отказоустойчивость: БД и K8s в 3+ ЦОД,
+     Отказоустойчивость: БД и Kubernetes в 3+ ЦОД,
      transactional outbox (at-least-once) + inbox (идемпотентный потребитель)
      = effectively-once.
      Результат: за 2+ года — отчётность по 1M+ счетов,
@@ -149,15 +151,15 @@ GitHub/[danil](https://github.com/danil)
      <!-- Отказоустойчивость обеспечивается:  
      — частичный отказ БД с автоматическим failover
        и реплицированной на 3+ ЦОД не останавливает сервис;  
-     — отказ экземпляров сервиса компенсируется K8s (3+ ЦОД);  
+     — отказ экземпляров сервиса компенсируется Kubernetes (3+ ЦОД);  
      — сетевые сбои компенсируются повторами между сервисом
        и источником данных: transactional outbox + at-least-once доставка,
        потребитель идемпотентен (inbox) - итог effectively-once;  -->
 
-   * Система, формирующая однотипный код
+   * Система формирования однотипного кода
      для outbox и inbox на основе go generate,
      с использованием шаблонизатора и Protobuf-контракта
-     — многие команды воспользовались этой системой в своих микросервисах
+     — многие команды воспользовались моей системой в своих микросервисах
      и получили гарантию целостности передачи внутрибанковских данных.
 
    * Инструментировал сервис (prometheus/client_golang) метрикой
@@ -168,7 +170,7 @@ GitHub/[danil](https://github.com/danil)
    [Рокетбанк][rocketbank.ru],
    старший бэкенд-разработчик
 
-   * Банковский процессинг на Go, PostgreSQL, RabbitMQ, K8s
+   * Банковский процессинг на Go, PostgreSQL, RabbitMQ, Kubernetes
      — SLA-гарантия ответа Mastercard/TSYS до 500 миллисекунд.
      Из интересного — кодек [ISO 8583][go8583], антифрод
 
@@ -179,7 +181,7 @@ GitHub/[danil](https://github.com/danil)
    <span title="Xena.Exchange">Xena Exchange</span>,
    старший бэкенд-разработчик
 
-   Криптовалютная биржа на Go, PostgreSQL, RabbitMQ, K8s, в том числе:
+   Криптовалютная биржа на Go, PostgreSQL, RabbitMQ, Kubernetes, в том числе:
 
    * Проксирование финансовых отчётов из основного приложения в админку через
      foreign-data wrapper<sup><sub>[4][PostgreSQL foreign-data wrapper]</sub></sup> и
