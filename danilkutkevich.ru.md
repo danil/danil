@@ -270,7 +270,7 @@ GitHub/[danil](https://github.com/danil)
 <!-- , после 3-го курса прошёл срочную службу в армии,
 а с 2003 года непрерывно работаю в коммерческой разработке -->
 
-<sub>[Curriculum vitae in *english*: danil.kutkevich.ru][]</sub>
+<sup><sub>[Curriculum vitae in *english*: danil.kutkevich.ru][]</sub></sup>
 
 [311-п]: https://nalog.gov.ru/rn77/about_fts/docs/8926082/
 [440-п цб]: https://cbr.ru/development/feddc/fns
